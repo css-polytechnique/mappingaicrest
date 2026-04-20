@@ -1,0 +1,476 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-02-11">
+    <creator>NetworkX 3.6.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="pole" type="string" />
+      <attribute id="1" title="weight" type="long" />
+    </attributes>
+    <nodes>
+      <node id="jean-françois chassagneux" label="jean-françois chassagneux">
+        <attvalues>
+          <attvalue for="0" value="Finance" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="machine learning" label="machine learning">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="5" />
+        </attvalues>
+      </node>
+      <node id="reinforcement learning" label="reinforcement learning">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="Philippe Choné" label="Philippe Choné">
+        <attvalues>
+          <attvalue for="0" value="Economics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="llm" label="llm">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="8" />
+        </attvalues>
+      </node>
+      <node id="transformers" label="transformers">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Samuel Coavoux" label="Samuel Coavoux">
+        <attvalues>
+          <attvalue for="0" value="Sociology" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="ai for replication" label="ai for replication">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="environmental impact of ai" label="environmental impact of ai">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="css" label="css">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="Sébastien Da Veiga" label="Sébastien Da Veiga">
+        <attvalues>
+          <attvalue for="0" value="Statistics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="explainable ai" label="explainable ai">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="trustworthy ai" label="trustworthy ai">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="Arnak Dalalyan" label="Arnak Dalalyan">
+        <attvalues>
+          <attvalue for="0" value="Statistics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="supervised learning" label="supervised learning">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="variable selection" label="variable selection">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="online learning" label="online learning">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="generative modeling" label="generative modeling">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Jean-David Fermanian" label="Jean-David Fermanian">
+        <attvalues>
+          <attvalue for="0" value="Finance" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="kernel methods" label="kernel methods">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="fairness" label="fairness">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="mmd" label="mmd">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="penalization" label="penalization">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Florian Grosset-Touba" label="Florian Grosset-Touba">
+        <attvalues>
+          <attvalue for="0" value="Economics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="rct" label="rct">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="graph neural networks" label="graph neural networks">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Caroline Hillairet" label="Caroline Hillairet">
+        <attvalues>
+          <attvalue for="0" value="Finance" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="nlp" label="nlp">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="4" />
+        </attvalues>
+      </node>
+      <node id="silicon sampling" label="silicon sampling">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Olivier Lopez" label="Olivier Lopez">
+        <attvalues>
+          <attvalue for="0" value="Finance" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="generative ai" label="generative ai">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="ai risk" label="ai risk">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="predictive ai" label="predictive ai">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Etienne Ollion" label="Etienne Ollion">
+        <attvalues>
+          <attvalue for="0" value="Sociology" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Julien Prat" label="Julien Prat">
+        <attvalues>
+          <attvalue for="0" value="Economics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="code interpretation" label="code interpretation">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Alessandro Riboni" label="Alessandro Riboni">
+        <attvalues>
+          <attvalue for="0" value="Economics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Adrien Saumard" label="Adrien Saumard">
+        <attvalues>
+          <attvalue for="0" value="Statistics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="unsupervised learning" label="unsupervised learning">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="mathematical tools for ai" label="mathematical tools for ai">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="hyper-parameter tuning" label="hyper-parameter tuning">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Sara Signorelli" label="Sara Signorelli">
+        <attvalues>
+          <attvalue for="0" value="Economics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="ai skill replacement" label="ai skill replacement">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="ai support for unemployed" label="ai support for unemployed">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Lionel Truquet" label="Lionel Truquet">
+        <attvalues>
+          <attvalue for="0" value="Statistics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="stochastic processes" label="stochastic processes">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="prediction" label="prediction">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Paola Tubaro" label="Paola Tubaro">
+        <attvalues>
+          <attvalue for="0" value="Sociology" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="ai supply chains" label="ai supply chains">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="ai data work" label="ai data work">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="ethics of ai" label="ethics of ai">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Arne Uhlendorff" label="Arne Uhlendorff">
+        <attvalues>
+          <attvalue for="0" value="Economics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="prediction of unemployment duration" label="prediction of unemployment duration">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Hesu Yoon" label="Hesu Yoon">
+        <attvalues>
+          <attvalue for="0" value="Sociology" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Anna Simoni" label="Anna Simoni">
+        <attvalues>
+          <attvalue for="0" value="Economics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="penalised methods" label="penalised methods">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="clustering" label="clustering">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Roland Rathelot" label="Roland Rathelot">
+        <attvalues>
+          <attvalue for="0" value="Economics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="matching on labour markets" label="matching on labour markets">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="information extraction" label="information extraction">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Anna Korba" label="Anna Korba">
+        <attvalues>
+          <attvalue for="0" value="Statistics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="optimal transport" label="optimal transport">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="optimisation" label="optimisation">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="Vincent Divol" label="Vincent Divol">
+        <attvalues>
+          <attvalue for="0" value="Statistics" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="dimension reduction" label="dimension reduction">
+        <attvalues>
+          <attvalue for="0" value="keyword" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="jean-françois chassagneux" target="machine learning" id="0" weight="1" />
+      <edge source="jean-françois chassagneux" target="reinforcement learning" id="1" weight="1" />
+      <edge source="machine learning" target="Arnak Dalalyan" id="2" weight="1" />
+      <edge source="machine learning" target="Florian Grosset-Touba" id="3" weight="1" />
+      <edge source="machine learning" target="Arne Uhlendorff" id="4" weight="1" />
+      <edge source="machine learning" target="Anna Korba" id="5" weight="1" />
+      <edge source="reinforcement learning" target="Philippe Choné" id="6" weight="1" />
+      <edge source="Philippe Choné" target="llm" id="7" weight="1" />
+      <edge source="Philippe Choné" target="transformers" id="8" weight="1" />
+      <edge source="llm" target="Samuel Coavoux" id="9" weight="1" />
+      <edge source="llm" target="Caroline Hillairet" id="10" weight="1" />
+      <edge source="llm" target="Etienne Ollion" id="11" weight="1" />
+      <edge source="llm" target="Julien Prat" id="12" weight="1" />
+      <edge source="llm" target="Alessandro Riboni" id="13" weight="1" />
+      <edge source="llm" target="Hesu Yoon" id="14" weight="1" />
+      <edge source="llm" target="Anna Simoni" id="15" weight="1" />
+      <edge source="Samuel Coavoux" target="ai for replication" id="16" weight="1" />
+      <edge source="Samuel Coavoux" target="environmental impact of ai" id="17" weight="1" />
+      <edge source="Samuel Coavoux" target="css" id="18" weight="1" />
+      <edge source="ai for replication" target="Caroline Hillairet" id="19" weight="1" />
+      <edge source="environmental impact of ai" target="Caroline Hillairet" id="20" weight="1" />
+      <edge source="environmental impact of ai" target="Paola Tubaro" id="21" weight="1" />
+      <edge source="css" target="Etienne Ollion" id="22" weight="1" />
+      <edge source="Sébastien Da Veiga" target="explainable ai" id="23" weight="1" />
+      <edge source="Sébastien Da Veiga" target="trustworthy ai" id="24" weight="1" />
+      <edge source="explainable ai" target="Lionel Truquet" id="25" weight="1" />
+      <edge source="trustworthy ai" target="Adrien Saumard" id="26" weight="1" />
+      <edge source="trustworthy ai" target="Lionel Truquet" id="27" weight="1" />
+      <edge source="Arnak Dalalyan" target="supervised learning" id="28" weight="1" />
+      <edge source="Arnak Dalalyan" target="variable selection" id="29" weight="1" />
+      <edge source="Arnak Dalalyan" target="online learning" id="30" weight="1" />
+      <edge source="Arnak Dalalyan" target="generative modeling" id="31" weight="1" />
+      <edge source="supervised learning" target="Etienne Ollion" id="32" weight="1" />
+      <edge source="supervised learning" target="Adrien Saumard" id="33" weight="1" />
+      <edge source="Jean-David Fermanian" target="kernel methods" id="34" weight="1" />
+      <edge source="Jean-David Fermanian" target="fairness" id="35" weight="1" />
+      <edge source="Jean-David Fermanian" target="mmd" id="36" weight="1" />
+      <edge source="Jean-David Fermanian" target="penalization" id="37" weight="1" />
+      <edge source="fairness" target="Vincent Divol" id="38" weight="1" />
+      <edge source="Florian Grosset-Touba" target="rct" id="39" weight="1" />
+      <edge source="Florian Grosset-Touba" target="graph neural networks" id="40" weight="1" />
+      <edge source="Caroline Hillairet" target="nlp" id="41" weight="1" />
+      <edge source="Caroline Hillairet" target="silicon sampling" id="42" weight="1" />
+      <edge source="nlp" target="Etienne Ollion" id="43" weight="1" />
+      <edge source="nlp" target="Alessandro Riboni" id="44" weight="1" />
+      <edge source="nlp" target="Hesu Yoon" id="45" weight="1" />
+      <edge source="Olivier Lopez" target="generative ai" id="46" weight="1" />
+      <edge source="Olivier Lopez" target="ai risk" id="47" weight="1" />
+      <edge source="Olivier Lopez" target="predictive ai" id="48" weight="1" />
+      <edge source="generative ai" target="Etienne Ollion" id="49" weight="1" />
+      <edge source="generative ai" target="Hesu Yoon" id="50" weight="1" />
+      <edge source="Julien Prat" target="code interpretation" id="51" weight="1" />
+      <edge source="Adrien Saumard" target="unsupervised learning" id="52" weight="1" />
+      <edge source="Adrien Saumard" target="mathematical tools for ai" id="53" weight="1" />
+      <edge source="Adrien Saumard" target="hyper-parameter tuning" id="54" weight="1" />
+      <edge source="Sara Signorelli" target="ai skill replacement" id="55" weight="1" />
+      <edge source="Sara Signorelli" target="ai support for unemployed" id="56" weight="1" />
+      <edge source="Lionel Truquet" target="stochastic processes" id="57" weight="1" />
+      <edge source="Lionel Truquet" target="prediction" id="58" weight="1" />
+      <edge source="Paola Tubaro" target="ai supply chains" id="59" weight="1" />
+      <edge source="Paola Tubaro" target="ai data work" id="60" weight="1" />
+      <edge source="Paola Tubaro" target="ethics of ai" id="61" weight="1" />
+      <edge source="Arne Uhlendorff" target="prediction of unemployment duration" id="62" weight="1" />
+      <edge source="Anna Simoni" target="penalised methods" id="63" weight="1" />
+      <edge source="Anna Simoni" target="clustering" id="64" weight="1" />
+      <edge source="Roland Rathelot" target="matching on labour markets" id="65" weight="1" />
+      <edge source="Roland Rathelot" target="information extraction" id="66" weight="1" />
+      <edge source="Anna Korba" target="optimal transport" id="67" weight="1" />
+      <edge source="Anna Korba" target="optimisation" id="68" weight="1" />
+      <edge source="Vincent Divol" target="dimension reduction" id="69" weight="1" />
+    </edges>
+  </graph>
+</gexf>
